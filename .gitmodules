@@ -1,0 +1,9 @@
+[submodule "cmwade-vcs"]
+	path = cmwade-vcs
+	url = https://github.com/cmwade/cmwade-vcs.git
+[submodule "Conway2P"]
+	path = Conway2P
+	url = https://github.com/cmwade/Conway2P.git
+[submodule "fakeos"]
+	path = fakeos
+	url = https://github.com/cmwade/fakeos.git
