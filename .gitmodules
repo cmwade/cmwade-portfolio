@@ -7,3 +7,6 @@
 [submodule "fakeos"]
 	path = fakeos
 	url = https://github.com/cmwade/fakeos.git
+[submodule "stringbuffer"]
+	path = stringbuffer
+	url = https://github.com/cmwade/stringbuffer.git
